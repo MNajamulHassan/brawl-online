@@ -7,7 +7,7 @@
   &nbsp;
   <img alt="Socket.IO" src="https://img.shields.io/badge/socket.io-realtime-C6F432?style=for-the-badge&logo=socketdotio&logoColor=white&labelColor=0B100D">
   &nbsp;
-  <img alt="84 tests passing" src="https://img.shields.io/badge/tests-84%20passing-C6F432?style=for-the-badge&labelColor=0B100D">
+  <a href="https://github.com/MNajamulHassan/brawl-online/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/MNajamulHassan/brawl-online/ci.yml?branch=main&style=for-the-badge&label=84%20tests&labelColor=0B100D&color=C6F432"></a>
   &nbsp;
   <a href="https://www.figma.com/design/EQYBNGig9Nqq831ED5Q1uJ"><img alt="Designed in Figma" src="https://img.shields.io/badge/designed%20in-Figma-FF7B3A?style=for-the-badge&logo=figma&logoColor=white&labelColor=0B100D"></a>
   &nbsp;
