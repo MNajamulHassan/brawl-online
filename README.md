@@ -71,9 +71,10 @@ maze-brawl/
 
 | Phase | Document |
 |---|---|
+| Research | [00 Game research](docs/00-game-research.md) |
 | Planning | [01 Project plan](docs/01-project-plan.md) |
 | Requirements | [02 Software requirements specification](docs/02-requirements.md) |
-| Design | [03 System design](docs/03-system-design.md) · [04 API reference](docs/04-api-reference.md) |
+| Design | [03 System design](docs/03-system-design.md) · [04 API reference](docs/04-api-reference.md) · [09 UI/UX design (Figma)](docs/09-ui-ux-design.md) |
 | Testing | [05 Test plan and report](docs/05-testing.md) |
 | Deployment | [06 Deployment guide](docs/06-deployment.md) |
 | Operation | [07 User guide](docs/07-user-guide.md) |
