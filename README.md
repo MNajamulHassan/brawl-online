@@ -1,10 +1,43 @@
-# Maze Brawl
+# 🎯 Maze Brawl: real-time multiplayer arena shooter in the browser
 
-A cross-platform, real-time multiplayer top-down shooter that runs in the browser. Phones and PCs play in the same match. The game runs on an **authoritative Node.js server**: clients send inputs, the server simulates the world and broadcasts the result, so no client can give itself extra health or speed.
+**Open a link and you're in a match. Phones and PCs play in the same arena.** It's a top-down shooter with three modes, bots, loot crates and a level-up skill draft, all running on an **authoritative Node.js server** with client-side prediction, so it feels instant and can't be cheated from the browser.
 
-![Node](https://img.shields.io/badge/node-%3E%3D20-339933) ![Tests](https://img.shields.io/badge/tests-84%20passing-c6f432) ![License](https://img.shields.io/badge/license-MIT-blue)
+<p align="center">
+  <img alt="Node 20+" src="https://img.shields.io/badge/node-20%2B-C6F432?style=for-the-badge&logo=nodedotjs&logoColor=0B100D&labelColor=0B100D">
+  &nbsp;
+  <img alt="Socket.IO" src="https://img.shields.io/badge/socket.io-realtime-C6F432?style=for-the-badge&logo=socketdotio&logoColor=white&labelColor=0B100D">
+  &nbsp;
+  <a href="https://github.com/MNajamulHassan/brawl-online/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/MNajamulHassan/brawl-online/ci.yml?branch=main&style=for-the-badge&label=84%20tests&labelColor=0B100D&color=C6F432"></a>
+  &nbsp;
+  <a href="https://www.figma.com/design/EQYBNGig9Nqq831ED5Q1uJ"><img alt="Designed in Figma" src="https://img.shields.io/badge/designed%20in-Figma-FF7B3A?style=for-the-badge&logo=figma&logoColor=white&labelColor=0B100D"></a>
+  &nbsp;
+  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-FF7B3A?style=for-the-badge&labelColor=0B100D"></a>
+</p>
 
-## Features
+![Maze Brawl lobby: mode select, quick play, match code and fighter customisation](docs/screenshots/lobby.png)
+
+<table>
+<tr>
+<td><img src="docs/design/02-hud-desktop.png" alt="In-game HUD design: score, timer, kill feed, health, XP and weapon panel"></td>
+<td><img src="docs/design/03-skill-draft.png" alt="Level-up skill draft: pick one of three skills"></td>
+<td><img src="docs/design/06-hud-mobile.png" alt="Mobile HUD with twin virtual thumbsticks"></td>
+</tr>
+<tr align="center"><td><b>HUD</b> · desktop</td><td><b>Skill draft</b> on level-up</td><td><b>Mobile</b> · twin sticks</td></tr>
+</table>
+
+## Why Maze Brawl
+
+| | |
+|---|---|
+| ⚡ **Instant play** | No install, no account. *Quick play* puts you in a match in one click; bots fill empty slots |
+| 📱 **True crossplay** | Keyboard and mouse on PC, twin virtual thumbsticks on touch screens, same match |
+| 🛡️ **Cheat-resistant netcode** | Server-authoritative 30 Hz simulation, 15 Hz snapshots, prediction and reconciliation, interpolation |
+| 🧬 **Builds, not grinding** | Every level-up drafts 3 of 15 skills that stack, and levels reset each round |
+| 🤖 **Smart bots** | Line-of-sight targeting, BFS pathfinding, and they revive teammates |
+| 🎨 **Designed first** | Full UI/UX in [Figma](https://www.figma.com/design/EQYBNGig9Nqq831ED5Q1uJ): design system, wireframes, user flow |
+| 🧪 **Engineered properly** | 84 automated tests, full SDLC documentation, Docker image, CI |
+
+## Features in detail
 
 | Area | What it does |
 |---|---|
@@ -26,8 +59,8 @@ A cross-platform, real-time multiplayer top-down shooter that runs in the browse
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/maze-brawl.git
-cd maze-brawl
+git clone https://github.com/MNajamulHassan/brawl-online.git
+cd brawl-online
 npm install
 npm start              # http://localhost:3000
 npm test               # 84 automated tests
@@ -86,4 +119,4 @@ Node.js 20+, Express 4, Socket.IO 4, HTML5 Canvas, vanilla ES modules (no build 
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT © Muhammad Najam-ul-Hassan. If you enjoyed a match, a ⭐ helps other players find it.
