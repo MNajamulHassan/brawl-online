@@ -5,6 +5,8 @@
 **Repository:** <https://github.com/MNajamulHassan/brawl-online>
 **Figma:** <https://www.figma.com/design/EQYBNGig9Nqq831ED5Q1uJ> · **User flow (FigJam):** <https://www.figma.com/board/F6xqKybpliU0w88oPY5m3W>
 
+**Play it live:** <https://brawl-online-production-911c24d1.up.railway.app>
+
 **Project report (PDF):** [Maze Brawl - Project Report.pdf](<Maze Brawl - Project Report.pdf>)
 
 ## Where each SDLC phase is documented
