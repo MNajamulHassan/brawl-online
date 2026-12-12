@@ -14,6 +14,8 @@
   <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-FF7B3A?style=for-the-badge&labelColor=0B100D"></a>
 </p>
 
+<p align="center"><a href="https://brawl-online-production-911c24d1.up.railway.app/"><b>▶ Play it live</b></a> · runs in any browser, phone or PC</p>
+
 ![Maze Brawl lobby: mode select, quick play, match code and fighter customisation](docs/screenshots/lobby.png)
 
 <table>
